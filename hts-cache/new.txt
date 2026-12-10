@@ -1,0 +1,3 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+14:16:54	128880/128880	---MCZ	200	added ('OK')	text/html	date:Thu,%2010%20Dec%202026%2012:16:54%20GMT	https://invitacionya.com/en/preview/teatro	/Users/ahmedeslam/websites/weddingstara/invitacionya.com/en/preview/teatro.html	(from )
+14:16:55	151/151	---M-Z	200	added ('OK')	text/plain	etag:%22173-6ae9e338-18126b582461cf71;br%22	https://invitacionya.com/robots.txt		(from )
